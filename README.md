@@ -1,7 +1,25 @@
-# My Witcher 3 Remastered mod list
+<div align="center">
 
-My mod list for **The Witcher 3: Wild Hunt — Remastered (5.0)** on PC: bug fixes, restored scenes, new quests, character details, and lighting.
-This guide records the versions I have installed and the extra steps needed to reproduce the setup.
+<img src="docs/icon.svg" alt="Witcher 3 Remastered Mod List" width="76" height="76">
+
+# Witcher 3 Remastered Mod List
+
+**Curated PC mod list for The Witcher 3: Wild Hunt — Remastered (Patch 5.01): bug fixes, restored scenes, new quests, character details, and lighting.**
+
+[![Patch](https://img.shields.io/badge/Patch-5.01%20GOG%20DX12-b45309)](#start-here)
+[![Mods](https://img.shields.io/badge/Installed%20Mods-33%20(27%20Manual%20%2B%206%20In--Game)-1f2937)](#manual-installations)
+[![Status](https://img.shields.io/badge/Status-Files%20Verified%20%2F%20Playtest%20Draft-ca8a04)](#fixes-and-checks)
+
+[Start Here](#start-here) · [Manual Mods](#manual-installations) · [In-Game Mods](#in-game-installations) · [Removed Mods](#removed-mods) · [Fixes & Checks](#fixes-and-checks) · [Setup Docs](docs/setup.md)
+
+*Exact archive versions, SHA-256 verified file trees, `mods.settings` priorities, and compatibility fixes.*
+
+</div>
+
+---
+
+<details>
+<summary><strong>Snapshot &amp; Update History (October 4–24, 2026)</strong></summary>
 
 **Snapshot: October 4, 2026.** GOG installation; DirectX 12 executable version `5.0.0.1044392`.
 **Addition: October 6, 2026.** VAXIS's ULTRA Plus Blood Physics standard 1.2 was verified against the installed files.
@@ -32,6 +50,10 @@ This guide records the versions I have installed and the extra steps needed to r
 **Addition: October 24, 2026.** [No Loading Screen Narrations](https://www.nexusmods.com/witcher3/mods/13280) (release 2, `modMuteLoadingNarrations`) was added and verified file for file against its archive. It replaces the narrated storybook recap videos shown while loading a save with a silent clip. Not yet tested in game; see the [note](docs/setup.md#no-loading-screen-narrations).
 
 **Addition: October 24, 2026.** [W3LoadFix](https://www.nexusmods.com/witcher3/mods/13881) 1.0.8 was added and verified file for file against its archive. Its log shows every feature active on game build `0x6AC555A3`; the first save load took 10.3 s and a world change 7.2 s. See the [note](docs/setup.md#w3loadfix).
+
+</details>
+
+---
 
 There are **33 installed mods: twenty-seven manual installations and six enabled in-game installations**, including Sharedutils as a dependency. ReShade is installed as a requirement of The Living Continent and is not counted as a mod.
 
